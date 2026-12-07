@@ -1,0 +1,1 @@
+Place your existing shop logo in this folder and name it shop-logo.png.
