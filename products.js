@@ -2,7 +2,7 @@
 // Leave price as null until the shop confirms the selling price.
 // Replace image with a path such as "assets/products/item-name.jpg".
 const PRODUCTS = [
-  {id:"sks-oil-pump",name:"SKS Racing High-Flow Oil Pump",brand:"SKS RACING",category:"Engine Parts",price:null,tag:"PERFORMANCE",description:"High-flow oil pump for selected Honda Wave 125 engine setups. Confirm compatibility before ordering.",image:""},
+  {id:"sks-oil-pump",name:"SKS Racing High-Flow Oil Pump",brand:"SKS RACING",category:"Engine Parts",price:null,tag:"PERFORMANCE",description:"High-flow oil pump for selected Honda Wave 125 engine setups. Confirm compatibility before ordering.",image:"assets/sks-high-flow-oil-pump.jpg"},
   {id:"sks-fuel-hose",name:"SKS Racing FI Petrol Hose",brand:"SKS RACING",category:"Fuel System",price:null,tag:"FUEL SYSTEM",description:"High-pressure fuel hose with fitting options. Confirm length, fitting angle and compatibility.",image:""},
   {id:"rg-injector",name:"RG Hi Performance Fuel Injector",brand:"RG RACING",category:"Fuel System",price:null,tag:"UPGRADE",description:"Performance fuel injector. Available specifications and fitment must be confirmed with the shop.",image:""},
   {id:"rg-spark-plug",name:"RG Racing Double Iridium Spark Plug",brand:"RG RACING",category:"Ignition",price:null,tag:"RACING",description:"Double iridium spark plug. Select the correct application for your motorcycle.",image:""},
